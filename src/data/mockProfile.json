@@ -1,0 +1,79 @@
+{
+  "name": "Charlie Englert",
+  "profilePic": "https://randomuser.me/api/portraits/men/75.jpg",
+  "companyName": "Notary Services Inc.",
+  "inBusinessSince": "2006-01-17",
+  "aboutMe": "I am a mobile notary signing agent since 2006 and a member of the National Notary Association. My number one goal is the best signing for my clients. I have extensive experience in real estate transactions and general notary work. My background has been screened and I am bonded.",
+  "phones": [
+    {
+      "type": "work",
+      "number": "415-730-8955",
+      "preferred": true
+    }
+  ],
+  "emails": [
+    {
+      "type": "work",
+      "address": "cenglert@notaryservices.com",
+      "preferred": true
+    }
+  ],
+  "billingAddress": {
+    "line1": "480 Fillmore St",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip": "94117"
+  },
+  "licenses": [
+    {
+      "state": "CA",
+      "number": "2391962",
+      "expiration": "2026-02-04"
+    }
+  ],
+  "pricing": [
+    {
+      "description": "Single loan ref w/ edocs",
+      "amount": 125
+    },
+    {
+      "description": "Second loan signing",
+      "amount": 50
+    },
+    {
+      "description": "Single document notarization",
+      "amount": 15
+    },
+    {
+      "description": "Additional document",
+      "amount": 10
+    }
+  ],
+  "capabilities": [
+    "Mobile Internet",
+    "24 Hour Service",
+    "RON Capable",
+    "E-Doc Capable"
+  ],
+  "availability": {
+    "mon": [
+      "AM",
+      "PM"
+    ],
+    "tue": [
+      "AM",
+      "PM"
+    ],
+    "wed": [
+      "AM"
+    ],
+    "thu": [],
+    "fri": [
+      "PM"
+    ],
+    "sat": [
+      "AM"
+    ],
+    "sun": []
+  }
+}
