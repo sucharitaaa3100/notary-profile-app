@@ -1,0 +1,252 @@
+{
+  "status": 0,
+  "userDirectory": {
+    "billingAddress": {
+      "address1": "123 Main St",
+      "address2": "Apt 4B",
+      "city": "Anytown",
+      "state": "CA",
+      "zip": "12345",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "area": "Downtown",
+      "streetAddress": "123 Main St",
+      "placeId": "ChIJN1t_tDeuEmsRUsoyG83frY4",
+      "preferred": true
+    },
+    "shippingAddress": {
+      "address1": "456 Oak Ave",
+      "address2": null,
+      "city": "Someville",
+      "state": "TX",
+      "zip": "67890",
+      "preferred": false
+    },
+    "customFields": {
+      "field1": "Ordained Minister",
+      "field2": "Member of the National Notary Association"
+    },
+    "capabilities": {
+      "csa": true,
+      "attorney": false,
+      "fax": true,
+      "email": true,
+      "internet": true,
+      "mobileHotspot": true,
+      "eSign": true,
+      "scanbacks": true,
+      "print": true
+    },
+    "availability": {
+      "monday": true,
+      "tuesday": true,
+      "wednesday": true,
+      "thursday": true,
+      "friday": true,
+      "saturday": false,
+      "sunday": false,
+      "am": true,
+      "pm": true
+    },
+    "commisionDetails": {
+      "isUploaded": true,
+      "commissionNo": "CN-987654321",
+      "commissionedState": "California",
+      "uploadURL": "https://example.com/uploads/commission.pdf",
+      "startDate": "2023-01-15T00:00:00.000Z",
+      "endDate": "2027-01-14T00:00:00.000Z",
+      "isVerified": true,
+      "expiryOn": "2027-01-14T00:00:00.000Z"
+    },
+    "backgroundCheck": {
+      "isUploaded": true,
+      "uploadURL": "https://example.com/uploads/backgroundcheck.pdf",
+      "startDate": "2025-06-01T00:00:00.000Z",
+      "endDate": "2026-05-31T00:00:00.000Z",
+      "name": "NNA Background Check",
+      "isVerified": true,
+      "expiryOn": "2026-05-31T00:00:00.000Z"
+    },
+    "insuranceCheck": {
+      "isUploaded": true,
+      "uploadURL": "https://example.com/uploads/insurance.pdf",
+      "insurerName": "State Farm",
+      "insuredAmount": "100000",
+      "startDate": "2025-01-01T00:00:00.000Z",
+      "endDate": "2026-01-01T00:00:00.000Z",
+      "isVerified": true,
+      "expiryOn": "2026-01-01T00:00:00.000Z"
+    },
+    "bondCheck": {
+      "isUploaded": true,
+      "uploadURL": "https://example.com/uploads/bond.pdf",
+      "name": "Notary Bond",
+      "startDate": "2023-01-15T00:00:00.000Z",
+      "endDate": "2027-01-14T00:00:00.000Z",
+      "isVerified": true,
+      "expiryOn": "2027-01-14T00:00:00.000Z"
+    },
+    "NNA": {
+      "isUploaded": true,
+      "uploadURL": "https://example.com/uploads/nna_cert.pdf",
+      "startDate": "2025-05-20T00:00:00.000Z",
+      "endDate": "2026-05-19T00:00:00.000Z",
+      "isVerified": true,
+      "expiryOn": "2026-05-19T00:00:00.000Z"
+    },
+    "spokenLanguages": [
+      "English",
+      "Spanish"
+    ],
+    "websites": [
+      "https://www.johndoenotary.com",
+      "https://www.linkedin.com/in/johndoe"
+    ],
+    "yearsExp": "5",
+    "otherLabels": [
+      "Loan Signing Agent",
+      "Mobile Notary"
+    ],
+    "zipcodes": [
+      "12345",
+      "12346",
+      "12347"
+    ],
+    "_id": "68a6049e0a4ffa0012f5e057",
+    "userId": {
+      "businessInfo": {
+        "businessLocation": {
+          "placeId": "",
+          "country": "",
+          "completeAddress": "",
+          "lat": null,
+          "lon": null,
+          "zip": "",
+          "city": "",
+          "area": "",
+          "streetAddress": ""
+        },
+        "businessImageURL": "https://firebasestorage.googleapis.com/v0/b/the-notary-app.appspot.com/o/office%20Logo%20Png.png?alt=media&token=ca0d3da1-66fa-4d79-ae47-09c25f2354c7",
+        "businessName": "",
+        "businessEmail": "",
+        "businessNumber": "",
+        "businessTaxCode": "",
+        "businessFax": ""
+      },
+      "homeLocation": {
+        "completeAddress": "1122 King Road, Moscow, ID, USA",
+        "zip": "83843",
+        "placeId": "ChIJ_yrOA88noFQROqBr9qlaLtc",
+        "lat": 46.7219299,
+        "lon": -117.0111134,
+        "city": "Moscow",
+        "area": "",
+        "state": "ID",
+        "streetAddress": ""
+      },
+      "badges": [],
+      "isCalenderPermissionNeeded": false,
+      "alertEmails": [],
+      "photoURL": "https://firebasestorage.googleapis.com/v0/b/the-notary-app.appspot.com/o/user.png?alt=media&token=a52198aa-5fdc-4a1c-8b22-7824fda01250",
+      "hasWebsite": false,
+      "websiteDomainName": "",
+      "hasBusiness": false,
+      "useBusinessDefault": false,
+      "customWebsiteEnabled": false,
+      "socialLinks": [],
+      "defaultTimeZone": "America/Los_Angeles",
+      "userTimeZone": "Asia/Calcutta",
+      "emailVerified": false,
+      "isPhoneNumberVerified": false,
+      "role": "user",
+      "bio": null,
+      "isPremiumUser": false,
+      "planString": null,
+      "planId": 0,
+      "planAmount": 0,
+      "nextStep": 0,
+      "tokens": [],
+      "isDirectoryProfileCreated": false,
+      "isCommissionUpdated": false,
+      "isBadgeUpdated": false,
+      "isCustomDomain": false,
+      "createdAt": "2025-08-15T11:26:46.165Z",
+      "isBusinessInfoSet": false,
+      "isConnectedCalendar": false,
+      "showDummydata": true,
+      "isProfileUpdated": true,
+      "isSchdulignLinkUpdated": true,
+      "isCostUpdated": false,
+      "bgColor": "#0f172a",
+      "textColor": "#E2E8F0",
+      "softColor": "#94a2b8",
+      "isServiceLinked": true,
+      "isReviewMeetingLinkSet": false,
+      "utmSource": null,
+      "utmId": null,
+      "isRONMeetingLinkSet": false,
+      "isInvoiceConfigsSet": false,
+      "isCertified": false,
+      "isInsured": false,
+      "showFreeSlotsOnly": false,
+      "meetingLink": null,
+      "GoogleReviewLink": null,
+      "paymentLink": null,
+      "isRealEstate_OFFLINE": true,
+      "isRealEstate_ONLINE": true,
+      "isSkippedCalender": false,
+      "isRON_ONLINE": true,
+      "isMOBILE_GENERAL": true,
+      "_id": "68a6049d0a4ffa0012f5dfe8",
+      "fullName": "Nandha",
+      "email": "nandhakumar1411@gmail.com",
+      "uid": "R1j035rUxDM71Gr2jjnx12VJ4v73",
+      "username": "nandhakumar1411",
+      "pushToken": [],
+      "linkedCalenderEmails": [],
+      "__v": 0,
+      "phoneNumber": 7022241414
+    },
+    "fullServices": [
+      {
+        "name": "Buyer Packages",
+        "cost": "150",
+        "description": "",
+        "_id": "68a6049e0a4ffa0012f5e058"
+      },
+      {
+        "name": "Seller Packages",
+        "cost": "150",
+        "description": "",
+        "_id": "68a6049e0a4ffa0012f5e059"
+      }
+    ],
+    "serviceableAreas": [
+      {
+        "completeAddress": "555 Pine St, Anytown, CA 12345, USA",
+        "placeId": "GhIJN1t_tDeuEmsRdaoyG83frY5",
+        "lat": 34.0532,
+        "lon": -118.2447,
+        "area": "Financial District",
+        "city": "Anytown",
+        "streetAddress": "555 Pine St",
+        "country": "US",
+        "zip": "12345",
+        "_id": "68a604d80a4ffa0012f5e139"
+      }
+    ],
+    "documentLinks": [
+      {
+        "documentType": "E&O Insurance",
+        "url": "https://example.com/uploads/eo_insurance.pdf",
+        "description": "Errors & Omissions Insurance Policy",
+        "uploadedAt": "2025-08-19T14:48:00.000Z",
+        "startDate": "2025-01-01T00:00:00.000Z",
+        "expirateDate": "2026-01-01T00:00:00.000Z",
+        "_id": "68a604d80a4ffa0012f5e13b"
+      }
+    ],
+    "__v": 2
+  },
+  "message": "User Found found"
+}
